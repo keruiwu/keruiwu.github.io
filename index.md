@@ -29,6 +29,28 @@ I like both theory and application research. My recent projects are:
   <span>Co-first authors / Equal contribution</span>
 </div>
 
+<div style="
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 1rem 0 0.8rem 0;
+  padding: 0.4rem 0.7rem;
+  border-left: 3px solid #d8c27a;
+  background: rgba(216, 194, 122, 0.10);
+  color: #d6d6d6;
+  font-size: 0.95rem;
+  border-radius: 6px;
+">
+  <span style="font-weight: 700; color: #d8c27a;">(α–β)</span>
+  <span>Alphabetical order</span>
+</div>
+
+- **Adversarially Batched Online Learning** [[pdf](https://arxiv.org/abs/2611.17500)]
+
+  <span style="font-weight: 700; color: #d8c27a;">(α–β)</span> Mingda Qiao, **Kerui Wu**
+
+  Preprint on **arXiv**
+
 - **Compute Allocation for LLM-based Evolutionary Search: From Depth-Breadth to Bandits** [[pdf](https://arxiv.org/abs/2605.29268)]
 
   **Kerui Wu**<sup style="font-size: 0.7em; color: #d8c27a;">*</sup>, Sixue Xing<sup style="font-size: 0.7em; color: #d8c27a;">*</sup>, Haoyu He<sup style="font-size: 0.7em; color: #d8c27a;">*</sup>, Zhuo Yang, Haozheng Luo, Tianfan Fu, Aarthy Nagarajan
