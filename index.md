@@ -45,6 +45,12 @@ I like both theory and application research. My recent projects are:
   <span>Alphabetical order</span>
 </div>
 
+- Agentic Group Evolution For Frontier Scientific Discovery [[pdf](https://arxiv.org/abs/2612.00750)] [[code](https://github.com/xingsixue123/Group-Evolution)]
+
+  **Kerui Wu**<sup style="font-size: 0.7em; color: #d8c27a;">*</sup>, Sixue Xing<sup style="font-size: 0.7em; color: #d8c27a;">*</sup>, Haoyu He<sup style="font-size: 0.7em; color: #d8c27a;">*</sup>, Yipin Guo, Yiyu Shi
+
+  Preprint on **arXiv**
+
 - **Adversarially Batched Online Learning** [[pdf](https://arxiv.org/abs/2611.17500)]
 
   <span style="font-weight: 700; color: #d8c27a;">(α–β)</span> Mingda Qiao, **Kerui Wu**
