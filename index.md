@@ -45,7 +45,7 @@ I like both theory and application research. My recent projects are:
   <span>Alphabetical order</span>
 </div>
 
-- Agentic Group Evolution For Frontier Scientific Discovery [[pdf](https://arxiv.org/abs/2612.00750)] [[code](https://github.com/xingsixue123/Group-Evolution)]
+- **Agentic Group Evolution For Frontier Scientific Discovery** [[pdf](https://arxiv.org/abs/2612.00750)] [[code](https://github.com/xingsixue123/Group-Evolution)]
 
   **Kerui Wu**<sup style="font-size: 0.7em; color: #d8c27a;">*</sup>, Sixue Xing<sup style="font-size: 0.7em; color: #d8c27a;">*</sup>, Haoyu He<sup style="font-size: 0.7em; color: #d8c27a;">*</sup>, Yipin Guo, Yiyu Shi
 
