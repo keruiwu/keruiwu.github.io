@@ -55,7 +55,7 @@ I like both theory and application research. My recent projects are:
 
   <span style="font-weight: 700; color: #d8c27a;">(α–β)</span> Mingda Qiao, **Kerui Wu**
 
-  Preprint on **arXiv**
+  **ICLR 2027** (Acceptance rate: 24%)
 
 - **Compute Allocation for LLM-based Evolutionary Search: From Depth-Breadth to Bandits** [[pdf](https://arxiv.org/abs/2605.29268)]
 
